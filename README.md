@@ -1,12 +1,1 @@
-## Hey, ich bin Vanish 👋
-
-- 🛠️ Supporter bei **NoriskClient**
-- 🎮 Game Designer bei **Sniffa Studio**
-
-### 💻 Systeme
-
-<img src="https://skillicons.dev/icons?i=windows,apple,linux,ubuntu" alt="Windows, macOS, Linux, Ubuntu" />
-
-### 🧰 Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,discord" alt="VS Code, Git, GitHub, Discord" />
+<p><img src="bilder/banner.png" width="100%" align="top" alt="Vanish winkt aus einer Lore, hinter ihm steht der Warden"><a href="https://sniffa.studio"><img src="bilder/sniffa.svg" width="100%" align="top" alt="Sniffa Studio: Founder und Game Designer"></a><a href="https://norisk.gg"><img src="bilder/norisk.svg" width="100%" align="top" alt="NoRisk Client: Supporter"></a><img src="bilder/programme.svg" width="100%" align="top" alt="Womit ich arbeite: Blockbench, Blender, Aseprite, Illustrator, After Effects, Premiere Pro, VS Code, Git, Windows, macOS, Linux"><a href="https://vaniish.de"><img src="bilder/website.svg" width="27.08%" align="top" alt="Website"></a><a href="https://discord.com/users/1333795027444564071"><img src="bilder/discord.svg" width="22.91%" align="top" alt="Discord"></a><a href="https://namemc.com/profile/3e9ce09e-a2fe-4721-b405-4557d8b839db"><img src="bilder/namemc.svg" width="22.91%" align="top" alt="NameMC"></a><a href="mailto:contact@vaniish.de"><img src="bilder/mail.svg" width="27.08%" align="top" alt="E-Mail an contact@vaniish.de"></a></p>
